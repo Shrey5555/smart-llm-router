@@ -1,0 +1,1425 @@
+[
+  {
+    "id": 1,
+    "category": "Definition Retrieval",
+    "question": "Which rule prescribes the application process for GST registration?",
+    "ground_truth": "Rule 8 prescribes the application for registration.",
+    "reference_answer": "GST registration applications are governed by Rule 8.",
+    "contexts": ["Rule 8 Application for Registration Forms GST REG-01, GST REG-02"],
+    "source": { "section": "Section 25 - Relevant Rules & Forms", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 2,
+    "category": "Definition Retrieval",
+    "question": "Which form is used for issuing a GST registration certificate?",
+    "ground_truth": "Form GST REG-06 is used for issuing a registration certificate.",
+    "reference_answer": "Registration certificates are issued in Form GST REG-06.",
+    "contexts": ["Rule 10 Issue of Registration Certificate Form GST REG-06"],
+    "source": { "section": "Section 25 - Relevant Rules & Forms", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 3,
+    "category": "Definition Retrieval",
+    "question": "Which rule deals with Aadhaar authentication for registered persons?",
+    "ground_truth": "Rule 10B deals with Aadhaar authentication for registered persons.",
+    "reference_answer": "Aadhaar authentication requirements are covered under Rule 10B.",
+    "contexts": ["Rule 10B Aadhaar authentication for registered person"],
+    "source": { "section": "Section 25 - Relevant Rules & Forms", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 4,
+    "category": "Definition Retrieval",
+    "question": "Which rule provides for separate registration for multiple places of business within a State?",
+    "ground_truth": "Rule 11 provides for separate registration for multiple places of business.",
+    "reference_answer": "Separate registration for multiple business locations is governed by Rule 11.",
+    "contexts": ["Rule 11 Separate registration for multiple places of business within a State or Union Territory"],
+    "source": { "section": "Section 25 - Relevant Rules & Forms", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 5,
+    "category": "Definition Retrieval",
+    "question": "Which rule covers grant of registration to a Non-Resident Taxable Person?",
+    "ground_truth": "Rule 13 covers registration for a Non-Resident Taxable Person.",
+    "reference_answer": "Registration of Non-Resident Taxable Persons is covered by Rule 13.",
+    "contexts": ["Rule 13 Grant of Registration to Non-Resident Taxable Person"],
+    "source": { "section": "Section 25 - Relevant Rules & Forms", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 6,
+    "category": "Fact Retrieval",
+    "question": "When did Section 25 of the CGST Act come into force?",
+    "ground_truth": "Section 25 came into force on 22.06.2017.",
+    "reference_answer": "Notification 01/2017-CT brought Section 25 into force with effect from 22 June 2017.",
+    "contexts": ["01/2017-CT dated 19.06.2017 brings Section 25 into force w.e.f. 22.06.2017"],
+    "source": { "section": "Section 25 Notifications", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "fact" }
+  },
+  {
+    "id": 7,
+    "category": "Fact Retrieval",
+    "question": "Which amendment inserted sub-sections (6A) to (6D) into Section 25?",
+    "ground_truth": "Finance (No. 2) Act, 2019 inserted sub-sections (6A) to (6D).",
+    "reference_answer": "Sub-sections (6A) to (6D) were inserted through the Finance (No. 2) Act, 2019.",
+    "contexts": ["Inserting sub-sec (6A) to (6D) of sec 25 w.e.f. 01.01.2020"],
+    "source": { "section": "Section 25 Notifications", "page": 119 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 8,
+    "category": "Definition Retrieval",
+    "question": "Which rule deals with physical verification of business premises in certain cases?",
+    "ground_truth": "Rule 25 deals with physical verification of business premises.",
+    "reference_answer": "Physical verification of business premises is covered under Rule 25.",
+    "contexts": ["Rule 25 Physical Verification of Business premises in certain cases"],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 9,
+    "category": "Definition Retrieval",
+    "question": "Which form is used for physical verification of business premises?",
+    "ground_truth": "Form GST REG-30 is used.",
+    "reference_answer": "Physical verification reports are issued using Form GST REG-30.",
+    "contexts": ["Rule 25 Physical Verification of Business premises in certain cases – Form GST REG-30"],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 10,
+    "category": "Definition Retrieval",
+    "question": "Which rule specifies methods of authentication under registration provisions?",
+    "ground_truth": "Rule 26 specifies methods of authentication.",
+    "reference_answer": "Methods of authentication are covered under Rule 26.",
+    "contexts": ["Rule 26 Methods of Authentication"],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 11,
+    "category": "Definition Retrieval",
+    "question": "Which rule governs export of goods or services under bond or Letter of Undertaking?",
+    "ground_truth": "Rule 96A governs exports under bond or LUT.",
+    "reference_answer": "Exports under bond or Letter of Undertaking are covered by Rule 96A.",
+    "contexts": ["Rule 96A Export of goods or services under bond or Letter of Undertaking"],
+    "source": { "section": "Refund Rules", "page": 221 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 12,
+    "category": "Definition Retrieval",
+    "question": "Which form is prescribed for export under LUT?",
+    "ground_truth": "Form GST RFD-11 is prescribed.",
+    "reference_answer": "Export under LUT requires Form GST RFD-11.",
+    "contexts": ["Rule 96A Forms GST RFD-11"],
+    "source": { "section": "Refund Rules", "page": 221 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 13,
+    "category": "Definition Retrieval",
+    "question": "Which rule provides for recovery of refund where export proceeds are not realized?",
+    "ground_truth": "Rule 96B provides for recovery of refund when export proceeds are not realized.",
+    "reference_answer": "Recovery in cases of unrealized export proceeds is covered under Rule 96B.",
+    "contexts": ["Rule 96B Recovery of refund of unutilised input tax credit or integrated tax paid on export of goods where export proceeds not realised"],
+    "source": { "section": "Refund Rules", "page": 221 },
+    "metadata": { "difficulty": "medium", "answer_type": "span" }
+  },
+  {
+    "id": 14,
+    "category": "Definition Retrieval",
+    "question": "Which rule relates to bank account for credit of refund?",
+    "ground_truth": "Rule 96C relates to bank account for credit of refund.",
+    "reference_answer": "Rule 96C governs the bank account used for refund credit.",
+    "contexts": ["Rule 96C Bank Account for credit of refund"],
+    "source": { "section": "Refund Rules", "page": 221 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 15,
+    "category": "Fact Retrieval",
+    "question": "When did Section 54 of the CGST Act come into force?",
+    "ground_truth": "Section 54 came into force on 01.07.2017.",
+    "reference_answer": "Notification 09/2017-CT brought Section 54 into force from 1 July 2017.",
+    "contexts": ["Brings into force sec 54 of the CGST Act, w.e.f. 01.07.2017"],
+    "source": { "section": "Section 54 Notifications", "page": 221 },
+    "metadata": { "difficulty": "easy", "answer_type": "fact" }
+  },
+  {
+    "id": 16,
+    "category": "Fact Retrieval",
+    "question": "Which notification extended the facility of LUT to all exporters?",
+    "ground_truth": "Notification 37/2017-CT dated 04.10.2017.",
+    "reference_answer": "The LUT facility was extended to all exporters through Notification 37/2017-CT.",
+    "contexts": ["Extension of facility of LUT to all exporters"],
+    "source": { "section": "Section 54 Notifications", "page": 221 },
+    "metadata": { "difficulty": "easy", "answer_type": "fact" }
+  },
+  {
+    "id": 17,
+    "category": "Fact Retrieval",
+    "question": "Which notification cross-empowered State Tax officers for processing refunds?",
+    "ground_truth": "Notification 39/2017-CT dated 13.10.2017.",
+    "reference_answer": "Refund processing powers were cross-empowered through Notification 39/2017-CT.",
+    "contexts": ["Cross-empowers State Tax officers for processing and grant of refund"],
+    "source": { "section": "Section 54 Notifications", "page": 221 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 18,
+    "category": "Definition Retrieval",
+    "question": "Which rule governs recovery by sale of movable or immovable property?",
+    "ground_truth": "Rule 147 governs recovery by sale of movable or immovable property.",
+    "reference_answer": "Recovery through sale of property is covered under Rule 147.",
+    "contexts": ["Rule 147 Recovery by sale of movable or immovable property"],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 19,
+    "category": "Definition Retrieval",
+    "question": "Which rule prohibits bidding or purchase by an officer?",
+    "ground_truth": "Rule 148 prohibits bidding or purchase by an officer.",
+    "reference_answer": "The prohibition on officer bidding is contained in Rule 148.",
+    "contexts": ["Rule 148 Prohibition against bidding or purchase by officer"],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 20,
+    "category": "Definition Retrieval",
+    "question": "Which rule provides for recovery through a court?",
+    "ground_truth": "Rule 156 provides for recovery through court.",
+    "reference_answer": "Recovery through court proceedings is governed by Rule 156.",
+    "contexts": ["Rule 156 Recovery through court"],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 21,
+    "category": "Fact Retrieval",
+    "question": "Which notification inserted Rules 143 to 157 into the CGST Rules?",
+    "ground_truth": "Notification 15/2017-CT dated 01.07.2017 inserted Rules 143 to 157.",
+    "reference_answer": "Rules 143 to 157 were inserted through Notification 15/2017-CT.",
+    "contexts": ["CGST (Third Amendment) Rules, 2017 – Inserting Rules 143 to 157"],
+    "source": { "section": "Recovery Rules Notifications", "page": 282 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 22,
+    "category": "Fact Retrieval",
+    "question": "Which circular prescribes the procedure for recovery of arrears under the existing law and reversal of inadmissible ITC?",
+    "ground_truth": "Circular 42/16/2018-GST dated 13.04.2018.",
+    "reference_answer": "Recovery of arrears and reversal of inadmissible ITC are clarified through Circular 42/16/2018-GST.",
+    "contexts": ["Procedure for recovery of arrears under the existing law and reversal of inadmissible input tax credit"],
+    "source": { "section": "Recovery Circulars", "page": 282 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 23,
+    "category": "Definition Retrieval",
+    "question": "Which section describes the procedure on receipt of an advance ruling application?",
+    "ground_truth": "Section 98 describes the procedure on receipt of an application.",
+    "reference_answer": "The procedure for processing advance ruling applications is contained in Section 98.",
+    "contexts": ["98. Procedure on receipt of application"],
+    "source": { "section": "Advance Ruling", "page": 301 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 24,
+    "category": "Fact Retrieval",
+    "question": "Within how many days must the Authority pronounce its advance ruling after receipt of application?",
+    "ground_truth": "Within 90 days from the date of receipt of application.",
+    "reference_answer": "The Authority must pronounce the advance ruling within ninety days of receiving the application.",
+    "contexts": ["The Authority shall pronounce its advance ruling in writing within ninety days from the date of receipt of application"],
+    "source": { "section": "Section 98(6)", "page": 301 },
+    "metadata": { "difficulty": "medium", "answer_type": "numeric" }
+  },
+  {
+    "id": 25,
+    "category": "Reasoning",
+    "question": "Can an advance ruling application be admitted if the same question is already pending in proceedings involving the applicant?",
+    "ground_truth": "No. The Authority shall not admit the application if the question is already pending or decided in proceedings involving the applicant.",
+    "reference_answer": "An application cannot be admitted where the same issue is already pending or decided in the applicant’s case.",
+    "contexts": ["The Authority shall not admit the application where the question raised is already pending or decided in any proceedings"],
+    "source": { "section": "Section 98(2)", "page": 301 },
+    "metadata": { "difficulty": "medium", "answer_type": "boolean" }
+  },
+  {
+    "id": 26,
+    "category": "Reasoning",
+    "question": "Is an opportunity of hearing required before rejecting an advance ruling application?",
+    "ground_truth": "Yes. No application shall be rejected unless an opportunity of hearing has been given.",
+    "reference_answer": "The applicant must be given an opportunity of hearing before rejection.",
+    "contexts": ["No application shall be rejected under this sub-section unless an opportunity of hearing has been given"],
+    "source": { "section": "Section 98(2)", "page": 301 },
+    "metadata": { "difficulty": "easy", "answer_type": "boolean" }
+  },
+  {
+    "id": 27,
+    "category": "Definition Retrieval",
+    "question": "Which rule governs certification of copies of advance rulings pronounced by the Authority?",
+    "ground_truth": "Rule 105 governs certification of copies of advance rulings.",
+    "reference_answer": "Certification of advance ruling copies is governed by Rule 105.",
+    "contexts": ["Rule 105 Certification of copies of advance rulings pronounced by the Authority"],
+    "source": { "section": "Section 98 Rules", "page": 301 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 28,
+    "category": "Fact Retrieval",
+    "question": "When did Section 98 of the CGST Act come into force?",
+    "ground_truth": "Section 98 came into force on 01.07.2017.",
+    "reference_answer": "Notification 09/2017-CT brought Section 98 into force with effect from 1 July 2017.",
+    "contexts": ["Brings into force sec 98 of the CGST Act, w.e.f. 01.07.2017"],
+    "source": { "section": "Section 98 Notifications", "page": 301 },
+    "metadata": { "difficulty": "easy", "answer_type": "fact" }
+  },
+  {
+    "id": 29,
+    "category": "Fact Retrieval",
+    "question": "Which circular provided for manual filing of applications for Advance Ruling and appeals before the Appellate Authority?",
+    "ground_truth": "Circular 25/25/2017-GST dated 21.12.2017.",
+    "reference_answer": "Manual filing of advance ruling applications was provided through Circular 25/25/2017-GST.",
+    "contexts": ["Manual filing of applications for Advance Ruling and appeals before Appellate Authority for Advance Ruling"],
+    "source": { "section": "Advance Ruling Circulars", "page": 301 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 30,
+    "category": "Fact Retrieval",
+    "question": "Which circular clarified GST applicability on supply of food in Anganwadis and Schools?",
+    "ground_truth": "Circular 149/05/2021-GST dated 17.06.2021.",
+    "reference_answer": "GST on food supplied in Anganwadis and Schools was clarified by Circular 149/05/2021-GST.",
+    "contexts": ["Clarification regarding applicability of GST on supply of food in Anganwadis and Schools"],
+    "source": { "section": "Circulars", "page": "60/74" },
+    "metadata": { "difficulty": "easy", "answer_type": "fact" }
+  },
+  {
+    "id": 31,
+    "category": "Fact Retrieval",
+    "question": "Which circular clarified GST on milling of wheat into flour or paddy into rice for distribution under PDS?",
+    "ground_truth": "Circular 153/09/2021-GST dated 17.06.2021.",
+    "reference_answer": "GST implications on milling for PDS distribution were clarified in Circular 153/09/2021-GST.",
+    "contexts": ["GST on milling of wheat into flour or paddy into rice for distribution by State Governments under PDS"],
+    "source": { "section": "Circulars", "page": "60/74" },
+    "metadata": { "difficulty": "easy", "answer_type": "fact" }
+  },
+  {
+    "id": 32,
+    "category": "Fact Retrieval",
+    "question": "Which circular clarified GST on guarantees provided by State Governments to their undertakings or PSUs?",
+    "ground_truth": "Circular 154/10/2021-GST dated 17.06.2021.",
+    "reference_answer": "GST on loan guarantees by State Governments was clarified in Circular 154/10/2021-GST.",
+    "contexts": ["GST on services supplied by State Govt. to their undertakings or PSUs by way of guaranteeing loans"],
+    "source": { "section": "Circulars", "page": 74 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 33,
+    "category": "Fact Retrieval",
+    "question": "Which circular clarified GST rates on laterals or parts of sprinkler or drip irrigation systems?",
+    "ground_truth": "Circular 155/11/2021-GST dated 17.06.2021.",
+    "reference_answer": "GST rates on laterals and parts of sprinkler/drip irrigation systems were clarified by Circular 155/11/2021-GST.",
+    "contexts": ["Clarification regarding GST rate on laterals/parts of Sprinklers or Drip Irrigation System"],
+    "source": { "section": "Circulars", "page": 74 },
+    "metadata": { "difficulty": "easy", "answer_type": "fact" }
+  },
+  {
+    "id": 34,
+    "category": "Fact Retrieval",
+    "question": "Which circular addressed GST applicability on liquidated damages, compensation and penalties arising from breach of contract?",
+    "ground_truth": "Circular 178/10/2022-GST dated 03.08.2022.",
+    "reference_answer": "GST on liquidated damages and compensation was clarified through Circular 178/10/2022-GST.",
+    "contexts": ["GST applicability on liquidated damages, compensation and penalty arising out of breach of contract"],
+    "source": { "section": "Circulars", "page": 74 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 35,
+    "category": "Fact Retrieval",
+    "question": "Which circular clarified GST rates and classification of goods based on the 47th GST Council meeting?",
+    "ground_truth": "Circular 179/11/2022-GST dated 03.08.2022.",
+    "reference_answer": "The recommendations of the 47th GST Council meeting were clarified through Circular 179/11/2022-GST.",
+    "contexts": ["Clarification regarding GST rates & classification (goods) based on recommendations of the 47th GST Council meeting"],
+    "source": { "section": "Circulars", "page": 74 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 36,
+    "category": "Fact Retrieval",
+    "question": "Which circular clarified GST rates and classification of certain goods after the 50th GST Council meeting?",
+    "ground_truth": "Circular 200/12/2023-GST dated 01.08.2023.",
+    "reference_answer": "Goods classification issues following the 50th GST Council meeting were addressed in Circular 200/12/2023-GST.",
+    "contexts": ["Clarification regarding GST rates and classification of certain goods based on recommendations of the 50th GST Council meeting"],
+    "source": { "section": "Circulars", "page": 74 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 37,
+    "category": "Fact Retrieval",
+    "question": "Which circular clarified applicability of GST on certain services in 2023?",
+    "ground_truth": "Circular 201/13/2023-GST dated 01.08.2023.",
+    "reference_answer": "Applicability of GST on certain services was clarified in Circular 201/13/2023-GST.",
+    "contexts": ["Clarifications regarding applicability of GST on certain services"],
+    "source": { "section": "Circulars", "page": 74 },
+    "metadata": { "difficulty": "easy", "answer_type": "fact" }
+  },
+  {
+    "id": 38,
+    "category": "Fact Retrieval",
+    "question": "Which circular clarified applicability of GST on certain services in July 2024?",
+    "ground_truth": "Circular 228/22/2024-GST dated 15.07.2024.",
+    "reference_answer": "GST applicability on certain services was clarified through Circular 228/22/2024-GST.",
+    "contexts": ["Clarifications regarding applicability of GST on certain services"],
+    "source": { "section": "Circulars", "page": 75 },
+    "metadata": { "difficulty": "easy", "answer_type": "fact" }
+  },
+  {
+    "id": 39,
+    "category": "Fact Retrieval",
+    "question": "Which circular clarified GST rates and classification of goods based on the 53rd GST Council meeting?",
+    "ground_truth": "Circular 229/23/2024-GST dated 15.07.2024.",
+    "reference_answer": "Goods classification issues arising from the 53rd GST Council meeting were clarified through Circular 229/23/2024-GST.",
+    "contexts": ["Clarification regarding GST rates & classification (goods) based on recommendations of the 53rd GST Council meeting"],
+    "source": { "section": "Circulars", "page": 75 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 40,
+    "category": "Fact Retrieval",
+    "question": "Which circular clarified the scope of 'as is / as is, where is basis' under GST Council recommendations?",
+    "ground_truth": "Circular 236/30/2024-GST dated 11.10.2024.",
+    "reference_answer": "The scope of 'as is / as is, where is basis' was clarified in Circular 236/30/2024-GST.",
+    "contexts": ["Clarification regarding the scope of 'as is / as is, where is basis' mentioned in GST Circulars"],
+    "source": { "section": "Circulars", "page": 75 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 41,
+    "category": "Comparison Questions",
+    "question": "What is the difference between Rule 13 and Rule 14 under Section 25?",
+    "ground_truth": "Rule 13 deals with registration of Non-Resident Taxable Persons, whereas Rule 14 deals with registration of persons supplying OIDAR services from outside India to non-taxable online recipients.",
+    "reference_answer": "Rule 13 applies to Non-Resident Taxable Persons, while Rule 14 applies to overseas suppliers of OIDAR services.",
+    "contexts": [
+      "Rule 13 Grant of Registration to Non-Resident Taxable Person",
+      "Rule 14 Grant of registration to a person supplying online information and database access or retrieval services from outside India"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "medium", "answer_type": "comparison" }
+  },
+  {
+    "id": 42,
+    "category": "Comparison Questions",
+    "question": "How does Rule 10 differ from Rule 10A under GST registration provisions?",
+    "ground_truth": "Rule 10 deals with issue of registration certificates, while Rule 10A deals with furnishing bank account details.",
+    "reference_answer": "Rule 10 governs issuance of registration certificates whereas Rule 10A governs bank account details submission.",
+    "contexts": [
+      "Rule 10 Issue of Registration Certificate",
+      "Rule 10A Furnishing of Bank Account Details"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "comparison" }
+  },
+  {
+    "id": 43,
+    "category": "Comparison Questions",
+    "question": "Compare Rule 96B and Rule 96C under refund provisions.",
+    "ground_truth": "Rule 96B deals with recovery of refunds where export proceeds are not realized, while Rule 96C deals with bank accounts for refund credit.",
+    "reference_answer": "Rule 96B concerns recovery of wrongly retained refunds; Rule 96C concerns the account used for refund disbursement.",
+    "contexts": [
+      "Rule 96B Recovery of refund where export proceeds not realised",
+      "Rule 96C Bank Account for credit of refund"
+    ],
+    "source": { "section": "Refund Rules", "page": 221 },
+    "metadata": { "difficulty": "medium", "answer_type": "comparison" }
+  },
+  {
+    "id": 44,
+    "category": "Comparison Questions",
+    "question": "What is the difference between Rule 155 and Rule 156 under recovery provisions?",
+    "ground_truth": "Rule 155 provides recovery through land revenue authorities, whereas Rule 156 provides recovery through courts.",
+    "reference_answer": "Rule 155 uses land revenue machinery while Rule 156 uses judicial recovery mechanisms.",
+    "contexts": [
+      "Rule 155 Recovery through land revenue authority",
+      "Rule 156 Recovery through court"
+    ],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "comparison" }
+  },
+  {
+    "id": 45,
+    "category": "Comparison Questions",
+    "question": "Compare Notification 37/2017-CT and Notification 39/2017-CT under Section 54.",
+    "ground_truth": "Notification 37/2017-CT extended LUT facility to exporters, while Notification 39/2017-CT cross-empowered State Tax officers for refund processing.",
+    "reference_answer": "One notification expands LUT eligibility and the other addresses refund administration.",
+    "contexts": [
+      "Extension of facility of LUT to all exporters",
+      "Cross-empowers State Tax officers for processing and grant of refund"
+    ],
+    "source": { "section": "Section 54 Notifications", "page": 221 },
+    "metadata": { "difficulty": "medium", "answer_type": "comparison" }
+  },
+  {
+    "id": 46,
+    "category": "Scenario-Based Questions",
+    "question": "A foreign company supplies online database access services directly to consumers in India. Which registration rule applies?",
+    "ground_truth": "Rule 14 applies.",
+    "reference_answer": "Registration must be obtained under Rule 14 governing OIDAR suppliers from outside India.",
+    "contexts": [
+      "Rule 14 Grant of registration to a person supplying online information and database access or retrieval services from a place outside India"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "medium", "answer_type": "scenario" }
+  },
+  {
+    "id": 47,
+    "category": "Scenario-Based Questions",
+    "question": "A taxpayer wants separate GST registrations for multiple business locations in the same state. Which rule governs the request?",
+    "ground_truth": "Rule 11 governs separate registration for multiple places of business.",
+    "reference_answer": "The taxpayer should apply under Rule 11.",
+    "contexts": [
+      "Rule 11 Separate registration for multiple places of business within a State"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "scenario" }
+  },
+  {
+    "id": 48,
+    "category": "Scenario-Based Questions",
+    "question": "An exporter receives a GST refund but later fails to realize export proceeds. Which rule may trigger recovery?",
+    "ground_truth": "Rule 96B may trigger recovery.",
+    "reference_answer": "Refund recovery can be initiated under Rule 96B if export proceeds are not realized.",
+    "contexts": [
+      "Rule 96B Recovery of refund of unutilised input tax credit or integrated tax paid on export of goods where export proceeds not realised"
+    ],
+    "source": { "section": "Refund Rules", "page": 221 },
+    "metadata": { "difficulty": "medium", "answer_type": "scenario" }
+  },
+  {
+    "id": 49,
+    "category": "Scenario-Based Questions",
+    "question": "An applicant files for an advance ruling on an issue already decided in his case. Should the Authority admit the application?",
+    "ground_truth": "No, the Authority should not admit the application.",
+    "reference_answer": "The application is inadmissible because the issue has already been decided in proceedings involving the applicant.",
+    "contexts": [
+      "Authority shall not admit the application where the question raised is already pending or decided"
+    ],
+    "source": { "section": "Section 98(2)", "page": 301 },
+    "metadata": { "difficulty": "medium", "answer_type": "scenario" }
+  },
+  {
+    "id": 50,
+    "category": "Scenario-Based Questions",
+    "question": "An applicant's advance ruling request is proposed to be rejected. Must a hearing be granted first?",
+    "ground_truth": "Yes, a hearing opportunity must be granted.",
+    "reference_answer": "The Authority cannot reject the application without providing an opportunity of hearing.",
+    "contexts": [
+      "No application shall be rejected unless an opportunity of hearing has been given"
+    ],
+    "source": { "section": "Section 98(2)", "page": 301 },
+    "metadata": { "difficulty": "easy", "answer_type": "scenario" }
+  },
+  {
+    "id": 51,
+    "category": "Multi-Hop Questions",
+    "question": "Which notification brought Section 54 into force and which notification later extended the LUT facility to exporters?",
+    "ground_truth": "Notification 09/2017-CT brought Section 54 into force, and Notification 37/2017-CT extended LUT facility.",
+    "reference_answer": "Section 54 became effective via Notification 09/2017-CT, and LUT eligibility was broadened by Notification 37/2017-CT.",
+    "contexts": [
+      "Brings into force sec 54 w.e.f. 01.07.2017",
+      "Extension of facility of LUT to all exporters"
+    ],
+    "source": { "section": "Section 54 Notifications", "page": 221 },
+    "metadata": { "difficulty": "hard", "answer_type": "multi_hop" }
+  },
+  {
+    "id": 52,
+    "category": "Multi-Hop Questions",
+    "question": "Which rule governs export under LUT and which form is prescribed under that rule?",
+    "ground_truth": "Rule 96A governs export under LUT and Form GST RFD-11 is prescribed.",
+    "reference_answer": "Exports under LUT are covered by Rule 96A using Form GST RFD-11.",
+    "contexts": [
+      "Rule 96A Export under LUT",
+      "Forms GST RFD-11"
+    ],
+    "source": { "section": "Refund Rules", "page": 221 },
+    "metadata": { "difficulty": "medium", "answer_type": "multi_hop" }
+  },
+  {
+    "id": 53,
+    "category": "Multi-Hop Questions",
+    "question": "Which rule provides for physical verification of business premises and which form is associated with it?",
+    "ground_truth": "Rule 25 and Form GST REG-30.",
+    "reference_answer": "Physical verification is conducted under Rule 25 using Form GST REG-30.",
+    "contexts": [
+      "Rule 25 Physical Verification of Business premises",
+      "Form GST REG-30"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "medium", "answer_type": "multi_hop" }
+  },
+  {
+    "id": 54,
+    "category": "Section Reference Questions",
+    "question": "Under which section is the procedure on receipt of an advance ruling application provided?",
+    "ground_truth": "Section 98.",
+    "reference_answer": "The procedure is contained in Section 98 of the CGST Act.",
+    "contexts": [
+      "98. Procedure on receipt of application"
+    ],
+    "source": { "section": "Section 98", "page": 301 },
+    "metadata": { "difficulty": "easy", "answer_type": "reference" }
+  },
+  {
+    "id": 55,
+    "category": "Section Reference Questions",
+    "question": "Under which section are refund-related notifications such as LUT extensions discussed?",
+    "ground_truth": "Section 54.",
+    "reference_answer": "Refund provisions including LUT-related notifications are discussed under Section 54.",
+    "contexts": [
+      "Section 54 notifications and refund provisions"
+    ],
+    "source": { "section": "Section 54", "page": 221 },
+    "metadata": { "difficulty": "easy", "answer_type": "reference" }
+  },
+  {
+    "id": 56,
+    "category": "Negative Questions",
+    "question": "Does Rule 148 permit officers to bid for attached property being sold during recovery proceedings?",
+    "ground_truth": "No.",
+    "reference_answer": "Rule 148 specifically prohibits bidding or purchase by an officer.",
+    "contexts": [
+      "Rule 148 Prohibition against bidding or purchase by officer"
+    ],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "boolean" }
+  },
+  {
+    "id": 57,
+    "category": "Negative Questions",
+    "question": "Can an advance ruling application be rejected without providing the applicant an opportunity of hearing?",
+    "ground_truth": "No.",
+    "reference_answer": "The law requires an opportunity of hearing before rejection.",
+    "contexts": [
+      "No application shall be rejected unless an opportunity of hearing has been given"
+    ],
+    "source": { "section": "Section 98(2)", "page": 301 },
+    "metadata": { "difficulty": "easy", "answer_type": "boolean" }
+  },
+  {
+    "id": 58,
+    "category": "Exception Questions",
+    "question": "What exception prevents admission of an advance ruling application under Section 98?",
+    "ground_truth": "The application cannot be admitted if the question is already pending or decided in proceedings involving the applicant.",
+    "reference_answer": "Pending or previously decided issues are excluded from admission.",
+    "contexts": [
+      "Authority shall not admit the application where the question raised is already pending or decided"
+    ],
+    "source": { "section": "Section 98(2)", "page": 301 },
+    "metadata": { "difficulty": "medium", "answer_type": "exception" }
+  },
+  {
+    "id": 59,
+    "category": "Amendment/Version Questions",
+    "question": "When were sub-sections (6A) to (6D) inserted into Section 25?",
+    "ground_truth": "They were inserted with effect from 01.01.2020 through the Finance (No. 2) Act, 2019.",
+    "reference_answer": "Section 25 was amended to include sub-sections (6A) to (6D) from 1 January 2020.",
+    "contexts": [
+      "Inserting sub-sec (6A) to (6D) of sec 25 w.e.f. 01.01.2020"
+    ],
+    "source": { "section": "Section 25 Amendments", "page": 119 },
+    "metadata": { "difficulty": "medium", "answer_type": "amendment" }
+  },
+  {
+    "id": 60,
+    "category": "Amendment/Version Questions",
+    "question": "Which notification amended Rule 142 with effect from 01.11.2024?",
+    "ground_truth": "Notification 20/2024-CT dated 08.10.2024.",
+    "reference_answer": "Rule 142 was amended through the CGST (Second Amendment) Rules, 2024 notified by 20/2024-CT.",
+    "contexts": [
+      "20/2024-CT dated 08.10.2024 – Amending Rule 142 w.e.f. 01.11.2024"
+    ],
+    "source": { "section": "Rule Notifications", "page": 267 },
+    "metadata": { "difficulty": "medium", "answer_type": "amendment" }
+  },
+  {
+    "id": 61,
+    "category": "Definition Retrieval",
+    "question": "Which rule governs grant of registration electronically?",
+    "ground_truth": "Rule 9A governs grant of registration electronically.",
+    "reference_answer": "Electronic grant of registration is covered under Rule 9A.",
+    "contexts": [
+      "Rule 9A Grant of registration electronically Forms GST REG-01, REG-02"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 62,
+    "category": "Definition Retrieval",
+    "question": "Which rule deals with grant of temporary identification number?",
+    "ground_truth": "Rule 16A deals with grant of temporary identification number.",
+    "reference_answer": "Temporary identification numbers are governed by Rule 16A.",
+    "contexts": [
+      "Rule 16A Grant of temporary identification number"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 63,
+    "category": "Definition Retrieval",
+    "question": "Which rule governs assignment of Unique Identity Number (UIN) to certain special entities?",
+    "ground_truth": "Rule 17 governs assignment of Unique Identity Number.",
+    "reference_answer": "Assignment of UIN to special entities is governed by Rule 17.",
+    "contexts": [
+      "Rule 17 Assignment of Unique Identity Number to Certain Special Entities"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 64,
+    "category": "Definition Retrieval",
+    "question": "Which rule requires display of GST registration certificate and GSTIN on the name board?",
+    "ground_truth": "Rule 18 requires display of registration certificate and GSTIN.",
+    "reference_answer": "Display requirements for registration certificate and GSTIN are prescribed under Rule 18.",
+    "contexts": [
+      "Rule 18 Display of registration certificate and GST Identification Number on the name board"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 65,
+    "category": "Definition Retrieval",
+    "question": "Which rule governs migration of persons registered under the existing law?",
+    "ground_truth": "Rule 24 governs migration of persons registered under the existing law.",
+    "reference_answer": "Migration from the previous tax regime is governed by Rule 24.",
+    "contexts": [
+      "Rule 24 Migration of persons registered under the existing law"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 66,
+    "category": "Scenario-Based Questions",
+    "question": "A foreign diplomatic organization requires a GST identification number without regular registration. Which rule applies?",
+    "ground_truth": "Rule 17 applies for assignment of a Unique Identity Number.",
+    "reference_answer": "The entity should obtain a UIN under Rule 17.",
+    "contexts": [
+      "Rule 17 Assignment of Unique Identity Number to Certain Special Entities"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "medium", "answer_type": "scenario" }
+  },
+  {
+    "id": 67,
+    "category": "Scenario-Based Questions",
+    "question": "A business is migrated from the pre-GST regime into GST. Which rule governs this migration?",
+    "ground_truth": "Rule 24 governs migration of persons registered under the existing law.",
+    "reference_answer": "Migration is governed by Rule 24.",
+    "contexts": [
+      "Rule 24 Migration of persons registered under the existing law"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "scenario" }
+  },
+  {
+    "id": 68,
+    "category": "Scenario-Based Questions",
+    "question": "A proper officer wants to physically verify a taxpayer's premises before granting registration. Which rule should be invoked?",
+    "ground_truth": "Rule 25 should be invoked.",
+    "reference_answer": "Physical verification of premises is carried out under Rule 25.",
+    "contexts": [
+      "Rule 25 Physical Verification of Business premises in certain cases"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "scenario" }
+  },
+  {
+    "id": 69,
+    "category": "Comparison Questions",
+    "question": "Compare Rule 17 and Rule 18 under Section 25.",
+    "ground_truth": "Rule 17 deals with assignment of UIN, whereas Rule 18 deals with display of registration certificate and GSTIN.",
+    "reference_answer": "Rule 17 concerns identification of special entities, while Rule 18 concerns compliance display requirements.",
+    "contexts": [
+      "Rule 17 Assignment of Unique Identity Number",
+      "Rule 18 Display of registration certificate and GSTIN"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "comparison" }
+  },
+  {
+    "id": 70,
+    "category": "Comparison Questions",
+    "question": "What is the difference between Rule 24 and Rule 25?",
+    "ground_truth": "Rule 24 governs migration from existing law, while Rule 25 governs physical verification of premises.",
+    "reference_answer": "One deals with transitional registration, while the other deals with verification procedures.",
+    "contexts": [
+      "Rule 24 Migration of persons registered under existing law",
+      "Rule 25 Physical Verification of Business premises"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "comparison" }
+  },
+  {
+    "id": 71,
+    "category": "Multi-Hop Questions",
+    "question": "Which rule governs registration of a Non-Resident Taxable Person and which form is prescribed?",
+    "ground_truth": "Rule 13 governs the registration and Form GST REG-09 is prescribed.",
+    "reference_answer": "Non-Resident Taxable Persons register under Rule 13 using Form GST REG-09.",
+    "contexts": [
+      "Rule 13 Grant of Registration to Non-Resident Taxable Person",
+      "Form GST REG-09"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "medium", "answer_type": "multi_hop" }
+  },
+  {
+    "id": 72,
+    "category": "Multi-Hop Questions",
+    "question": "Which rule governs registration of OIDAR suppliers and which form is prescribed?",
+    "ground_truth": "Rule 14 governs registration and Form GST REG-10 is prescribed.",
+    "reference_answer": "OIDAR suppliers outside India register under Rule 14 using Form GST REG-10.",
+    "contexts": [
+      "Rule 14 Grant of registration to OIDAR suppliers",
+      "Forms GST REG-06, REG-10"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "medium", "answer_type": "multi_hop" }
+  },
+  {
+    "id": 73,
+    "category": "Multi-Hop Questions",
+    "question": "Which rule governs assignment of UIN and which forms are associated with it?",
+    "ground_truth": "Rule 17 governs UIN assignment and uses Forms GST REG-06 and GST REG-13.",
+    "reference_answer": "Special entities obtain UIN under Rule 17 through Forms REG-06 and REG-13.",
+    "contexts": [
+      "Rule 17 Assignment of Unique Identity Number",
+      "Forms GST REG-06, REG-13"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "medium", "answer_type": "multi_hop" }
+  },
+  {
+    "id": 74,
+    "category": "Section Reference Questions",
+    "question": "Which section contains the rules related to GST registration, including Rules 8 to 26?",
+    "ground_truth": "Section 25.",
+    "reference_answer": "Registration provisions and associated rules are listed under Section 25.",
+    "contexts": [
+      "Section 25 - Relevant Rules & Forms"
+    ],
+    "source": { "section": "Section 25", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "reference" }
+  },
+  {
+    "id": 75,
+    "category": "Negative Questions",
+    "question": "Does Rule 18 prescribe any GST form for displaying the registration certificate?",
+    "ground_truth": "No. The rule is listed with 'Nil' forms.",
+    "reference_answer": "Rule 18 does not prescribe a specific GST form.",
+    "contexts": [
+      "Rule 18 Display of registration certificate and GSTIN - Nil"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "medium", "answer_type": "boolean" }
+  },
+  {
+    "id": 76,
+    "category": "Negative Questions",
+    "question": "Does Rule 26 prescribe any GST form for methods of authentication?",
+    "ground_truth": "No.",
+    "reference_answer": "Rule 26 is listed without any prescribed form.",
+    "contexts": [
+      "Rule 26 Methods of Authentication - Nil"
+    ],
+    "source": { "section": "Section 25 Rules", "page": 119 },
+    "metadata": { "difficulty": "easy", "answer_type": "boolean" }
+  },
+  {
+    "id": 77,
+    "category": "Exception Questions",
+    "question": "Under Section 98, what must happen before an application can be rejected?",
+    "ground_truth": "The applicant must be given an opportunity of hearing.",
+    "reference_answer": "A hearing opportunity is mandatory before rejection.",
+    "contexts": [
+      "No application shall be rejected unless an opportunity of hearing has been given"
+    ],
+    "source": { "section": "Section 98", "page": 301 },
+    "metadata": { "difficulty": "easy", "answer_type": "exception" }
+  },
+  {
+    "id": 78,
+    "category": "Amendment/Version Questions",
+    "question": "Which amendment inserted Rules 143 to 157 into the CGST Rules?",
+    "ground_truth": "CGST (Third Amendment) Rules, 2017 through Notification 15/2017-CT.",
+    "reference_answer": "Rules 143–157 were inserted by the CGST (Third Amendment) Rules, 2017.",
+    "contexts": [
+      "15/2017-CT dated 01.07.2017 – Inserting Rules 143 to 157"
+    ],
+    "source": { "section": "Recovery Rules Notifications", "page": 282 },
+    "metadata": { "difficulty": "medium", "answer_type": "amendment" }
+  },
+  {
+    "id": 79,
+    "category": "Amendment/Version Questions",
+    "question": "Which notification inserted Rule 142B and Form GST DRC-01D?",
+    "ground_truth": "Notification 38/2023-CT dated 04.08.2023.",
+    "reference_answer": "Rule 142B and Form GST DRC-01D were inserted by Notification 38/2023-CT.",
+    "contexts": [
+      "CGST (Second Amendment) Rules, 2023 – Inserting Rule 142B and Form GST DRC-01D"
+    ],
+    "source": { "section": "Recovery Rules Notifications", "page": 282 },
+    "metadata": { "difficulty": "medium", "answer_type": "amendment" }
+  },
+  {
+    "id": 80,
+    "category": "Fact Retrieval",
+    "question": "Which notification inserted Rule 144A with effect from 01.01.2022?",
+    "ground_truth": "Notification 40/2021-CT dated 29.12.2021.",
+    "reference_answer": "Rule 144A was inserted by Notification 40/2021-CT effective 1 January 2022.",
+    "contexts": [
+      "40/2021-CT – Inserting Rule 144A w.e.f. 01.01.2022"
+    ],
+    "source": { "section": "Recovery Rules Notifications", "page": 282 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 81,
+    "category": "Definition Retrieval",
+    "question": "Which rule governs recovery from a surety under GST recovery provisions?",
+    "ground_truth": "Rule 157 governs recovery from a surety.",
+    "reference_answer": "Recovery from a surety is covered under Rule 157.",
+    "contexts": ["Rule 157 Recovery from surety"],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 82,
+    "category": "Definition Retrieval",
+    "question": "Which rule governs attachment of debts and shares during recovery proceedings?",
+    "ground_truth": "Rule 151 governs attachment of debts and shares.",
+    "reference_answer": "Attachment of debts and shares is covered under Rule 151.",
+    "contexts": ["Rule 151 Attachment of debts and shares, etc."],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 83,
+    "category": "Definition Retrieval",
+    "question": "Which rule governs attachment of property in the custody of courts or public officers?",
+    "ground_truth": "Rule 152 governs attachment of property in custody of courts or public officers.",
+    "reference_answer": "Rule 152 covers attachment of property held by courts or public officers.",
+    "contexts": ["Rule 152 Attachment of property in custody of courts or Public Officer"],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 84,
+    "category": "Definition Retrieval",
+    "question": "Which rule governs attachment of interest in a partnership?",
+    "ground_truth": "Rule 153 governs attachment of interest in partnership.",
+    "reference_answer": "Attachment of partnership interests is governed by Rule 153.",
+    "contexts": ["Rule 153 Attachment of interest in partnership"],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 85,
+    "category": "Definition Retrieval",
+    "question": "Which rule governs disposal of proceeds from the sale of attached property?",
+    "ground_truth": "Rule 154 governs disposal of proceeds of sale of goods or property.",
+    "reference_answer": "Distribution of sale proceeds is governed by Rule 154.",
+    "contexts": ["Rule 154 Disposal of proceeds of sale of goods or conveyance and movable or immovable property"],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "span" }
+  },
+  {
+    "id": 86,
+    "category": "Scenario-Based Questions",
+    "question": "A tax authority wants to recover dues through the land revenue administration. Which rule applies?",
+    "ground_truth": "Rule 155 applies.",
+    "reference_answer": "Recovery through land revenue authorities is governed by Rule 155.",
+    "contexts": ["Rule 155 Recovery through land revenue authority"],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "scenario" }
+  },
+  {
+    "id": 87,
+    "category": "Scenario-Based Questions",
+    "question": "A taxpayer's debts held by a third party are attached for recovery. Which rule authorizes this action?",
+    "ground_truth": "Rule 151 authorizes attachment of debts and shares.",
+    "reference_answer": "The attachment is authorized under Rule 151.",
+    "contexts": ["Rule 151 Attachment of debts and shares, etc."],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "medium", "answer_type": "scenario" }
+  },
+  {
+    "id": 88,
+    "category": "Scenario-Based Questions",
+    "question": "Property belonging to a taxpayer is under court custody. Which rule governs its attachment for GST recovery?",
+    "ground_truth": "Rule 152 governs attachment of such property.",
+    "reference_answer": "Attachment must proceed under Rule 152.",
+    "contexts": ["Rule 152 Attachment of property in custody of courts or Public Officer"],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "medium", "answer_type": "scenario" }
+  },
+  {
+    "id": 89,
+    "category": "Comparison Questions",
+    "question": "Compare Rule 151 and Rule 152 under recovery provisions.",
+    "ground_truth": "Rule 151 deals with debts and shares, while Rule 152 deals with property in court or public officer custody.",
+    "reference_answer": "Rule 151 targets financial assets; Rule 152 targets property under legal custody.",
+    "contexts": [
+      "Rule 151 Attachment of debts and shares",
+      "Rule 152 Attachment of property in custody of courts or Public Officer"
+    ],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "medium", "answer_type": "comparison" }
+  },
+  {
+    "id": 90,
+    "category": "Comparison Questions",
+    "question": "What is the difference between Rule 154 and Rule 155?",
+    "ground_truth": "Rule 154 governs disposal of sale proceeds, while Rule 155 governs recovery through land revenue authorities.",
+    "reference_answer": "One deals with allocation of proceeds and the other with recovery mechanisms.",
+    "contexts": [
+      "Rule 154 Disposal of proceeds of sale",
+      "Rule 155 Recovery through land revenue authority"
+    ],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "comparison" }
+  },
+  {
+    "id": 91,
+    "category": "Multi-Hop Questions",
+    "question": "Which notification inserted Rules 143–157 and which later notification inserted Rule 144A?",
+    "ground_truth": "Notification 15/2017-CT inserted Rules 143–157, and Notification 40/2021-CT inserted Rule 144A.",
+    "reference_answer": "The recovery framework originated in 2017 and was expanded through Notification 40/2021-CT.",
+    "contexts": [
+      "15/2017-CT – Inserting Rules 143 to 157",
+      "40/2021-CT – Inserting Rule 144A"
+    ],
+    "source": { "section": "Recovery Notifications", "page": 282 },
+    "metadata": { "difficulty": "hard", "answer_type": "multi_hop" }
+  },
+  {
+    "id": 92,
+    "category": "Multi-Hop Questions",
+    "question": "Which rule governs recovery through court and which form is prescribed?",
+    "ground_truth": "Rule 156 governs recovery through court and uses Form GST DRC-19.",
+    "reference_answer": "Court-based recovery proceedings are initiated under Rule 156 using Form GST DRC-19.",
+    "contexts": [
+      "Rule 156 Recovery through court",
+      "Form GST DRC-19"
+    ],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "medium", "answer_type": "multi_hop" }
+  },
+  {
+    "id": 93,
+    "category": "Section Reference Questions",
+    "question": "Under which section are the GST recovery rules and notifications discussed in the manual excerpt?",
+    "ground_truth": "Section 79.",
+    "reference_answer": "The recovery provisions discussed in the excerpt relate to Section 79.",
+    "contexts": [
+      "Section 79 - Recovery provisions"
+    ],
+    "source": { "section": "Section 79", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "reference" }
+  },
+  {
+    "id": 94,
+    "category": "Negative Questions",
+    "question": "Does Rule 149 permit sale of attached property on holidays?",
+    "ground_truth": "No. Rule 149 prohibits sale on holidays.",
+    "reference_answer": "Sale on holidays is expressly prohibited under Rule 149.",
+    "contexts": [
+      "Rule 149 Prohibition against sale on holidays"
+    ],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "boolean" }
+  },
+  {
+    "id": 95,
+    "category": "Negative Questions",
+    "question": "Does Rule 148 allow GST officers to purchase property sold during recovery proceedings?",
+    "ground_truth": "No.",
+    "reference_answer": "Rule 148 expressly prohibits officers from bidding or purchasing such property.",
+    "contexts": [
+      "Rule 148 Prohibition against bidding or purchase by officer"
+    ],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "boolean" }
+  },
+  {
+    "id": 96,
+    "category": "Exception Questions",
+    "question": "What restriction applies to officers in recovery auctions under Rule 148?",
+    "ground_truth": "Officers are prohibited from bidding or purchasing property sold in recovery proceedings.",
+    "reference_answer": "The exception is that officers cannot participate as buyers in such auctions.",
+    "contexts": [
+      "Rule 148 Prohibition against bidding or purchase by officer"
+    ],
+    "source": { "section": "Recovery Rules", "page": 282 },
+    "metadata": { "difficulty": "easy", "answer_type": "exception" }
+  },
+  {
+    "id": 97,
+    "category": "Amendment/Version Questions",
+    "question": "Which notification inserted Rule 142A and Forms GST DRC-07A and DRC-08A?",
+    "ground_truth": "Notification 60/2018-CT dated 30.10.2018.",
+    "reference_answer": "Rule 142A and related forms were introduced through Notification 60/2018-CT.",
+    "contexts": [
+      "60/2018-CT – Inserting Rule 142A and Forms GST DRC-07A, DRC-08A"
+    ],
+    "source": { "section": "Recovery Notifications", "page": 282 },
+    "metadata": { "difficulty": "medium", "answer_type": "amendment" }
+  },
+  {
+    "id": 98,
+    "category": "Amendment/Version Questions",
+    "question": "Which notification amended Form GST DRC-09 in 2020?",
+    "ground_truth": "Notification 79/2020-CT dated 15.10.2020.",
+    "reference_answer": "Form GST DRC-09 was amended through Notification 79/2020-CT.",
+    "contexts": [
+      "79/2020-CT – Amending Form GST DRC-09"
+    ],
+    "source": { "section": "Recovery Notifications", "page": 282 },
+    "metadata": { "difficulty": "medium", "answer_type": "amendment" }
+  },
+  {
+    "id": 99,
+    "category": "Fact Retrieval",
+    "question": "Which circular clarified various issues relating to fake invoices and demand/penalty provisions under the CGST Act?",
+    "ground_truth": "Circular 171/03/2022-GST dated 06.07.2022.",
+    "reference_answer": "Issues relating to fake invoices were clarified through Circular 171/03/2022-GST.",
+    "contexts": [
+      "Clarification on various issues relating to applicability of demand and penalty provisions involving fake invoices"
+    ],
+    "source": { "section": "Section 74 Circulars", "page": 267 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 100,
+    "category": "Fact Retrieval",
+    "question": "Which circular identified the reviewing, revisional and appellate authorities for orders passed by the Common Adjudicating Authority?",
+    "ground_truth": "Circular 250/07/2025-GST dated 24.06.2025.",
+    "reference_answer": "The relevant authorities were specified in Circular 250/07/2025-GST.",
+    "contexts": [
+      "Reviewing authority, Revisional Authority and Appellate Authority in respect of orders passed by Common Adjudicating Authority"
+    ],
+    "source": { "section": "Section 74 Circulars", "page": 267 },
+    "metadata": { "difficulty": "medium", "answer_type": "fact" }
+  },
+  {
+    "id": 101,
+    "language": "Hindi",
+    "category": "Definition Retrieval",
+    "question": "GST में Rule 10B किस विषय से संबंधित है?",
+    "ground_truth": "Rule 10B पंजीकृत व्यक्ति के Aadhaar authentication से संबंधित है।",
+    "reference_answer": "Rule 10B registered person के Aadhaar authentication को govern करता है।",
+    "contexts": ["Rule 10B Aadhaar authentication for registered person"],
+    "source": { "section": "Section 25", "page": 119 }
+  },
+  {
+    "id": 102,
+    "language": "Hindi",
+    "category": "Definition Retrieval",
+    "question": "Rule 25 का मुख्य उद्देश्य क्या है?",
+    "ground_truth": "व्यवसाय परिसर का भौतिक सत्यापन।",
+    "reference_answer": "Rule 25 business premises verification से संबंधित है।",
+    "contexts": ["Rule 25 Physical Verification of Business premises"],
+    "source": { "section": "Section 25", "page": 119 }
+  },
+  {
+    "id": 103,
+    "language": "Hindi",
+    "category": "Fact Retrieval",
+    "question": "Section 25 CGST Act में कब लागू हुआ था?",
+    "ground_truth": "22.06.2017",
+    "reference_answer": "Notification 01/2017-CT द्वारा Section 25 को 22 जून 2017 से लागू किया गया।",
+    "contexts": ["Brings into force sec 25 w.e.f. 22.06.2017"],
+    "source": { "section": "Section 25 Notifications", "page": 119 }
+  },
+  {
+    "id": 104,
+    "language": "Hindi",
+    "category": "Scenario-Based",
+    "question": "यदि कोई विदेशी कंपनी भारत में OIDAR services प्रदान करती है, तो कौन सा rule लागू होगा?",
+    "ground_truth": "Rule 14",
+    "reference_answer": "OIDAR suppliers के लिए Rule 14 लागू होता है।",
+    "contexts": ["Rule 14 OIDAR registration"],
+    "source": { "section": "Section 25", "page": 119 }
+  },
+  {
+    "id": 105,
+    "language": "Hindi",
+    "category": "Comparison",
+    "question": "Rule 13 और Rule 14 में क्या अंतर है?",
+    "ground_truth": "Rule 13 NRTP registration के लिए है जबकि Rule 14 OIDAR suppliers के लिए है।",
+    "reference_answer": "Rule 13 Non-Resident Taxable Person हेतु और Rule 14 OIDAR service providers हेतु है।",
+    "contexts": ["Rule 13", "Rule 14"],
+    "source": { "section": "Section 25", "page": 119 }
+  },
+  {
+    "id": 106,
+    "language": "Hindi",
+    "category": "Negative",
+    "question": "क्या Rule 148 अधिकारी को recovery auction में property खरीदने की अनुमति देता है?",
+    "ground_truth": "नहीं।",
+    "reference_answer": "Rule 148 officer को bidding या purchase करने से रोकता है।",
+    "contexts": ["Rule 148 Prohibition against bidding or purchase by officer"],
+    "source": { "section": "Recovery Rules", "page": 282 }
+  },
+  {
+    "id": 107,
+    "language": "Hindi",
+    "category": "Fact Retrieval",
+    "question": "LUT facility सभी exporters के लिए किस notification द्वारा बढ़ाई गई थी?",
+    "ground_truth": "Notification 37/2017-CT",
+    "reference_answer": "Notification 37/2017-CT ने LUT facility सभी exporters तक बढ़ाई।",
+    "contexts": ["Extension of facility of LUT to all exporters"],
+    "source": { "section": "Section 54", "page": 221 }
+  },
+  {
+    "id": 108,
+    "language": "Hindi",
+    "category": "Multi-Hop",
+    "question": "Export under LUT किस rule में है और कौन सा form उपयोग होता है?",
+    "ground_truth": "Rule 96A और Form GST RFD-11",
+    "reference_answer": "LUT export Rule 96A के अंतर्गत है और Form GST RFD-11 उपयोग होता है।",
+    "contexts": ["Rule 96A", "Form GST RFD-11"],
+    "source": { "section": "Refund Rules", "page": 221 }
+  },
+  {
+    "id": 109,
+    "language": "Hindi",
+    "category": "Exception",
+    "question": "Advance Ruling application कब admit नहीं की जाएगी?",
+    "ground_truth": "जब वही प्रश्न applicant के मामले में पहले से pending या decided हो।",
+    "reference_answer": "Pending/decided matters पर application admit नहीं होगी।",
+    "contexts": ["Question already pending or decided"],
+    "source": { "section": "Section 98", "page": 301 }
+  },
+  {
+    "id": 110,
+    "language": "Hindi",
+    "category": "Fact Retrieval",
+    "question": "Advance ruling कितने दिनों के भीतर pronounce करनी होती है?",
+    "ground_truth": "90 दिनों के भीतर।",
+    "reference_answer": "Authority को 90 दिनों के भीतर ruling देनी होती है।",
+    "contexts": ["within ninety days"],
+    "source": { "section": "Section 98", "page": 301 }
+  },
+  {
+    "id": 111,
+    "language": "Hinglish",
+    "category": "Definition Retrieval",
+    "question": "Rule 10A GST mein kis cheez ke liye hai?",
+    "ground_truth": "Bank account details furnish karne ke liye.",
+    "reference_answer": "Rule 10A registered taxpayer ke bank account details submission ko cover karta hai.",
+    "contexts": ["Rule 10A Furnishing of Bank Account Details"],
+    "source": { "section": "Section 25", "page": 119 }
+  },
+  {
+    "id": 112,
+    "language": "Hinglish",
+    "category": "Scenario-Based",
+    "question": "Agar taxpayer ke multiple business locations same state mein hain, to kaunsa rule apply hoga?",
+    "ground_truth": "Rule 11",
+    "reference_answer": "Multiple registrations ke liye Rule 11 apply hoga.",
+    "contexts": ["Rule 11 Separate registration"],
+    "source": { "section": "Section 25", "page": 119 }
+  },
+  {
+    "id": 113,
+    "language": "Hinglish",
+    "category": "Fact Retrieval",
+    "question": "Section 54 GST Act mein kab se effective hua tha?",
+    "ground_truth": "01.07.2017",
+    "reference_answer": "Section 54 ko 1 July 2017 se implement kiya gaya tha.",
+    "contexts": ["Brings into force sec 54"],
+    "source": { "section": "Section 54", "page": 221 }
+  },
+  {
+    "id": 114,
+    "language": "Hinglish",
+    "category": "Scenario-Based",
+    "question": "Exporter ne refund le liya but export proceeds realize nahi hue. Recovery kis rule ke under hogi?",
+    "ground_truth": "Rule 96B",
+    "reference_answer": "Recovery Rule 96B ke under initiate ho sakti hai.",
+    "contexts": ["Rule 96B Recovery of refund"],
+    "source": { "section": "Refund Rules", "page": 221 }
+  },
+  {
+    "id": 115,
+    "language": "Hinglish",
+    "category": "Negative",
+    "question": "Kya Rule 149 holiday par attached property sale karne ki permission deta hai?",
+    "ground_truth": "Nahi.",
+    "reference_answer": "Rule 149 holiday sales ko prohibit karta hai.",
+    "contexts": ["Prohibition against sale on holidays"],
+    "source": { "section": "Recovery Rules", "page": 282 }
+  },
+  {
+    "id": 116,
+    "language": "Hinglish",
+    "category": "Comparison",
+    "question": "Rule 96B aur Rule 96C mein kya difference hai?",
+    "ground_truth": "96B refund recovery se related hai, 96C refund credit bank account se related hai.",
+    "reference_answer": "Rule 96B recovery aur Rule 96C refund credit account ko govern karta hai.",
+    "contexts": ["Rule 96B", "Rule 96C"],
+    "source": { "section": "Refund Rules", "page": 221 }
+  },
+  {
+    "id": 117,
+    "language": "Hinglish",
+    "category": "Fact Retrieval",
+    "question": "GST on liquidated damages clarify karne wala circular kaunsa tha?",
+    "ground_truth": "178/10/2022-GST",
+    "reference_answer": "Circular 178/10/2022-GST ne liquidated damages par GST clarify kiya.",
+    "contexts": ["GST applicability on liquidated damages"],
+    "source": { "section": "Circulars", "page": 74 }
+  },
+  {
+    "id": 118,
+    "language": "Hinglish",
+    "category": "Multi-Hop",
+    "question": "Non-Resident Taxable Person registration ke liye kaunsa rule aur form use hota hai?",
+    "ground_truth": "Rule 13 aur Form GST REG-09",
+    "reference_answer": "NRTP registration Rule 13 ke under Form GST REG-09 se hota hai.",
+    "contexts": ["Rule 13", "Form GST REG-09"],
+    "source": { "section": "Section 25", "page": 119 }
+  },
+  {
+    "id": 119,
+    "language": "Hinglish",
+    "category": "Exception",
+    "question": "Advance ruling application reject karne se pehle kya mandatory hai?",
+    "ground_truth": "Opportunity of hearing dena mandatory hai.",
+    "reference_answer": "Applicant ko hearing ka chance diya jana zaroori hai.",
+    "contexts": ["opportunity of hearing"],
+    "source": { "section": "Section 98", "page": 301 }
+  },
+  {
+    "id": 120,
+    "language": "Hinglish",
+    "category": "Fact Retrieval",
+    "question": "Fake invoices se related demand aur penalty issues kis circular mein clarify hue the?",
+    "ground_truth": "171/03/2022-GST",
+    "reference_answer": "Circular 171/03/2022-GST fake invoices related provisions ko explain karta hai.",
+    "contexts": ["fake invoices"],
+    "source": { "section": "Section 74 Circulars", "page": 267 }
+  },
+
+  {
+    "id": 121,
+    "language": "Hindi-English Mixed",
+    "category": "Scenario-Based",
+    "question": "A taxpayer wants Aadhaar authentication before registration approval. Which rule is relevant?",
+    "ground_truth": "Rule 10B",
+    "reference_answer": "Rule 10B Aadhaar authentication requirements ko govern karta hai.",
+    "contexts": ["Rule 10B Aadhaar authentication"],
+    "source": { "section": "Section 25", "page": 119 }
+  },
+  {
+    "id": 122,
+    "language": "Hindi-English Mixed",
+    "category": "Comparison",
+    "question": "Rule 25 aur Rule 26 mein kya difference hai?",
+    "ground_truth": "Rule 25 physical verification ke liye hai aur Rule 26 authentication methods ke liye hai.",
+    "reference_answer": "Rule 25 verification aur Rule 26 authentication process ko govern karta hai.",
+    "contexts": ["Rule 25", "Rule 26"],
+    "source": { "section": "Section 25", "page": 119 }
+  },
+  {
+    "id": 123,
+    "language": "Hindi-English Mixed",
+    "category": "Fact Retrieval",
+    "question": "GST rates and classification after the 53rd GST Council meeting kis circular mein clarify hua tha?",
+    "ground_truth": "229/23/2024-GST",
+    "reference_answer": "Circular 229/23/2024-GST mein clarification di gayi thi.",
+    "contexts": ["53rd GST Council meeting"],
+    "source": { "section": "Circulars", "page": 75 }
+  },
+  {
+    "id": 124,
+    "language": "Hindi-English Mixed",
+    "category": "Negative",
+    "question": "Kya pending issue par advance ruling application admit ki ja sakti hai?",
+    "ground_truth": "Nahi.",
+    "reference_answer": "Pending ya decided issue par application admit nahi hogi.",
+    "contexts": ["already pending or decided"],
+    "source": { "section": "Section 98", "page": 301 }
+  },
+  {
+    "id": 125,
+    "language": "Hindi-English Mixed",
+    "category": "Multi-Hop",
+    "question": "Physical verification kis rule mein hai aur kaunsa form use hota hai?",
+    "ground_truth": "Rule 25 aur Form GST REG-30",
+    "reference_answer": "Rule 25 ke under Form GST REG-30 use kiya jata hai.",
+    "contexts": ["Rule 25", "Form GST REG-30"],
+    "source": { "section": "Section 25", "page": 119 }
+  },
+  {
+    "id": 126,
+    "language": "Hindi-English Mixed",
+    "category": "Fact Retrieval",
+    "question": "GST on food supplied in Anganwadis and Schools kis circular mein clarify hua tha?",
+    "ground_truth": "149/05/2021-GST",
+    "reference_answer": "Circular 149/05/2021-GST mein clarification diya gaya tha.",
+    "contexts": ["food in Anganwadis and Schools"],
+    "source": { "section": "Circulars", "page": 74 }
+  },
+  {
+    "id": 127,
+    "language": "Hindi-English Mixed",
+    "category": "Fact Retrieval",
+    "question": "Lending of securities under Securities Lending Scheme par GST clarification kis circular mein tha?",
+    "ground_truth": "119/38/2019-GST",
+    "reference_answer": "Circular 119/38/2019-GST ne clarification provide kiya.",
+    "contexts": ["taxability of lending of securities"],
+    "source": { "section": "Circulars", "page": 60 }
+  },
+  {
+    "id": 128,
+    "language": "Hindi-English Mixed",
+    "category": "Scenario-Based",
+    "question": "A taxpayer's property is attached and recovery court ke through karni hai. Kaunsa rule applicable hai?",
+    "ground_truth": "Rule 156",
+    "reference_answer": "Court recovery ke liye Rule 156 apply hota hai.",
+    "contexts": ["Rule 156 Recovery through court"],
+    "source": { "section": "Recovery Rules", "page": 282 }
+  },
+  {
+    "id": 129,
+    "language": "Hindi-English Mixed",
+    "category": "Exception",
+    "question": "Advance ruling reject hone par order mein kya specify karna zaroori hai?",
+    "ground_truth": "Rejection ke reasons specify karne honge.",
+    "reference_answer": "Authority ko rejection ke reasons order mein mention karne honge.",
+    "contexts": ["reasons for such rejection shall be specified"],
+    "source": { "section": "Section 98", "page": 301 }
+  },
+  {
+    "id": 130,
+    "language": "Hindi-English Mixed",
+    "category": "Fact Retrieval",
+    "question": "As-is / as-is-where-is basis ke scope ko clarify karne wala circular kaunsa tha?",
+    "ground_truth": "236/30/2024-GST",
+    "reference_answer": "Circular 236/30/2024-GST ne is concept ko clarify kiya.",
+    "contexts": ["scope of as is / as is where is basis"],
+    "source": { "section": "Circulars", "page": 75 }
+  }
+]
+

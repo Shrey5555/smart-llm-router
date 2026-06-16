@@ -1,0 +1,7 @@
+{
+    "ragas_faithfulness": 1.0,
+    "ragas_relevancy": 0.0,
+    "ragas_precision": 0.0,
+    "bert_score_f1": 0.7736943364143372,
+    "llm_judge_score": 1
+}
